@@ -782,8 +782,6 @@
                             <i class="fas fa-wifi text-6xl text-accent-400/50 group-hover:scale-110 transition-transform"></i>
                         </div>
                         <div class="absolute top-4 right-4">
-                            <span class="px-3 py-1 bg-yellow-500/20 text-yellow-400 rounded-full text-xs font-medium border border-yellow-500/30" data-i18n="projects.p1">
-                                🥇 Priorité 1
                             </span>
                         </div>
                     </div>
@@ -807,8 +805,6 @@
                             <i class="fas fa-chart-line text-6xl text-cyan-400/50 group-hover:scale-110 transition-transform"></i>
                         </div>
                         <div class="absolute top-4 right-4">
-                            <span class="px-3 py-1 bg-silver-500/20 text-silver-400 rounded-full text-xs font-medium border border-silver-500/30" data-i18n="projects.p2">
-                                🥈 Priorité 2
                             </span>
                         </div>
                     </div>
@@ -832,8 +828,6 @@
                             <i class="fas fa-bug text-6xl text-purple-400/50 group-hover:scale-110 transition-transform"></i>
                         </div>
                         <div class="absolute top-4 right-4">
-                            <span class="px-3 py-1 bg-bronze-500/20 text-bronze-400 rounded-full text-xs font-medium border border-bronze-500/30" data-i18n="projects.p3">
-                                🥉 Priorité 3
                             </span>
                         </div>
                     </div>
@@ -1053,7 +1047,6 @@
                 <div class="bg-gradient-to-r from-gray-900 to-gray-800 text-white p-8 text-center">
                     <h1 class="text-4xl font-bold tracking-wider mb-3">GOUIZAT WAEL</h1>
                     <div class="flex flex-wrap justify-center gap-x-4 gap-y-1 text-sm text-gray-300 mb-3">
-                        <span><i class="fas fa-phone mr-1"></i>07 67 58 28 14</span>
                         <span><i class="fas fa-envelope mr-1"></i>gouizat.wael@gmail.com</span>
                         <span><i class="fab fa-linkedin mr-1"></i>www.linkedin.com/in/wael-gouizat</span>
                     </div>
@@ -1159,11 +1152,11 @@
             </div>
 
             <div class="text-center mt-8 reveal">
-                <button onclick="window.print()" class="px-8 py-3 bg-gradient-to-r from-accent-500 to-cyan-500 rounded-full font-medium hover:shadow-lg hover:shadow-accent-500/25 transition-all inline-flex items-center gap-2">
-                    <i class="fas fa-print"></i>
-                    <span data-i18n="cv.print">Imprimer / Télécharger en PDF</span>
-                </button>
-                <p class="text-gray-500 text-sm mt-2" data-i18n="cv.print_hint">Utilisez Ctrl+P ou le bouton pour sauvegarder en PDF</p>
+               <a id="cv-btn" href="./CV_GOUIZAT_WAEL.pdf" target="_blank" class="px-8 py-3 bg-gradient-to-r from-accent-500 to-cyan-500 rounded-full font-medium hover:shadow-lg hover:shadow-accent-500/25 transition-all inline-flex items-center gap-2 text-dark-900">
+                    <i class="fas fa-file-pdf"></i>
+                    <span data-i18n="cv.download">Voir le CV en PDF</span>
+                </a>
+                <p class="text-gray-500 text-sm mt-2" data-i18n="cv.download_hint">Document PDF officiel</p>
             </div>
         </div>
     </section>
@@ -1208,7 +1201,6 @@
                     </div>
                     <div>
                         <h4 class="font-semibold mb-1" data-i18n="contact.phone">Téléphone</h4>
-                        <p class="text-gray-400 text-sm">07 67 58 28 14</p>
                     </div>
                     <i class="fas fa-arrow-right ml-auto text-gray-500 group-hover:text-accent-400 group-hover:translate-x-1 transition-all"></i>
                 </a>
@@ -1350,11 +1342,9 @@
                     subtitle: "&lt;Projets/&gt;",
                     title: "Mes <span class=\"gradient-text\">réalisations</span> académiques",
                     desc: "SAE classées du plus important au moins important",
-                    p1: "🥇 Priorité 1",
-                    p2: "🥈 Priorité 2",
-                    p3: "🥉 Priorité 3",
+                  
                     sae501: {
-                        title: "SAE 5.01 — Wi-Fi d'entreprise sécurisé et supervision Wazuh",
+                        title: "SAE — Wi-Fi d'entreprise sécurisé et supervision Wazuh",
                         desc: "Conception d'une architecture Wi-Fi entreprise avec authentification WPA2-Enterprise via FreeRADIUS, réseau invité isolé et supervision sécurité centralisée avec Wazuh."
                     },
                     siem: {
@@ -1443,8 +1433,8 @@
                         li5: "Gestion des tickets et résolution d'incidents : diagnostic, supervision et sécurisation des services réseau (Fortinet)"
                     },
                     edu_title: "FORMATION",
-                    print: "Imprimer / Télécharger en PDF",
-                    print_hint: "Utilisez Ctrl+P ou le bouton pour sauvegarder en PDF"
+                    download: "Voir le CV en PDF",
+                    download_hint: "Document PDF officiel"
                 },
                 contact: {
                     subtitle: "&lt;Contact/&gt;",
@@ -1507,11 +1497,9 @@
                     subtitle: "&lt;Projects/&gt;",
                     title: "My academic <span class=\"gradient-text\">achievements</span>",
                     desc: "Projects ranked from most to least important",
-                    p1: "🥇 Priority 1",
-                    p2: "🥈 Priority 2",
-                    p3: "🥉 Priority 3",
+    
                     sae501: {
-                        title: "SAE 5.01 — Secure Enterprise Wi-Fi and Wazuh Supervision",
+                        title: "SAE — Secure Enterprise Wi-Fi and Wazuh Supervision",
                         desc: "Design of an enterprise Wi-Fi architecture with WPA2-Enterprise authentication via FreeRADIUS, isolated guest network, and centralized security supervision with Wazuh."
                     },
                     siem: {
@@ -1600,8 +1588,8 @@
                         li5: "Ticket management and incident resolution: diagnosis, supervision, and security of network services (Fortinet)"
                     },
                     edu_title: "EDUCATION",
-                    print: "Print / Download as PDF",
-                    print_hint: "Use Ctrl+P or the button to save as PDF"
+                    download: "Download CV (PDF)",
+                    download_hint: "Official PDF Document"
                 },
                 contact: {
                     subtitle: "&lt;Contact/&gt;",
@@ -1624,8 +1612,8 @@
         
         // Dictionaries for typing animation
         const namesDict = {
-            fr: ['WAEL GOUIZAT', 'Étudiant Cybersécurité', 'Administrateur Réseaux'],
-            en: ['WAEL GOUIZAT', 'Cybersecurity Student', 'Network Administrator']
+            fr: ['WAEL GOUIZAT', 'Étudiant en Cybersécurité'],
+            en: ['WAEL GOUIZAT', 'Cybersecurity Student']
         };
 
         let currentLang = localStorage.getItem('lang') || 'fr';
@@ -1699,13 +1687,22 @@
             currentLang = lang;
             localStorage.setItem('lang', lang);
             
-            // 1. Update static text
+            // 1. Mettre à jour les textes (traductions existantes)
             updateContent(lang);
             
-            // 2. Update active flag visual
+            // 2. Mettre à jour le drapeau actif
             updateActiveFlag(lang);
 
-            // 3. Reset Typing Animation
+            // 3. Changer le lien du PDF (Français vs Anglais)
+            const pdfFile = (lang === 'en') ? './CV_GOUIZAT_WAEL_EN.pdf' : './CV_GOUIZAT_WAEL.pdf';
+            const cvBtn = document.getElementById('cv-btn');
+            
+            // Si le bouton existe, on change son lien
+            if (cvBtn) {
+                cvBtn.setAttribute('href', pdfFile);
+            }
+
+            // 4. Relancer l'animation de frappe (Typing)
             clearTimeout(typingTimeout);
             names = namesDict[lang];
             nameIndex = 0;
